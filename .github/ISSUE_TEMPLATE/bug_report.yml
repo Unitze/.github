@@ -1,0 +1,53 @@
+name: 🐛 バグ報告
+description: 期待どおりに動かない問題を報告する
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        バグを報告していただき、ありがとうございます。セキュリティ上の脆弱性は、公開の Issue ではなくセキュリティポリシーの手順で報告してください。
+  - type: textarea
+    id: description
+    attributes:
+      label: 概要
+      description: どのような問題が起きているか、簡潔に書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |
+        1. ○○を開く
+        2. ○○をクリックする
+        3. エラーが表示される
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する動作
+      description: 本来はどうなるべきですか？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動作
+      description: 実際にはどうなりましたか？エラーメッセージやスクリーンショットがあれば添付してください。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 環境
+      placeholder: |
+        - OS:
+        - ブラウザ / ランタイム:
+        - バージョン:
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足情報
+      description: その他、問題の解決に役立ちそうな情報があれば書いてください。
