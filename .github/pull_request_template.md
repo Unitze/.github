@@ -1,27 +1,27 @@
-## 概要
+## Summary
 
-<!-- この PR で何を、なぜ変更したかを書いてください -->
+<!-- What does this PR change, and why? -->
 
-## 関連 Issue
+## Related issues
 
-<!-- 例: Closes #123 -->
+<!-- e.g. Closes #123 -->
 
-## 変更内容
+## Changes
 
 -
 
-## 確認方法
+## How to test
 
-<!-- レビュアーが変更を確認するための手順を書いてください -->
+<!-- Steps a reviewer can follow to verify the change -->
 
 1.
 
-## スクリーンショット
+## Screenshots
 
-<!-- 見た目の変更がある場合に添付してください。不要ならこのセクションを削除してください -->
+<!-- For visual changes. Delete this section if not applicable. -->
 
-## チェックリスト
+## Checklist
 
-- [ ] 自分で変更内容をレビューした
-- [ ] 必要に応じてテストを追加・更新した
-- [ ] 必要に応じてドキュメントを更新した
+- [ ] I've reviewed my own changes
+- [ ] I've added or updated tests where needed
+- [ ] I've updated documentation where needed

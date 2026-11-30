@@ -1,29 +1,31 @@
-# セキュリティポリシー
+**English** · [日本語](SECURITY.ja.md)
 
-Unitze は、プロジェクトのセキュリティを重視しています。安全性の向上にご協力いただき、ありがとうございます。
+# Security Policy
 
-## 脆弱性を報告する
+We take the security of our projects seriously and appreciate your help in keeping them safe.
 
-**セキュリティ上の脆弱性は、公開の Issue、プルリクエスト、Discussions には投稿しないでください。**
+## Reporting a vulnerability
 
-代わりに、GitHub から非公開で報告してください。
+**Please do not report security vulnerabilities through public issues, pull requests or discussions.**
 
-1. 該当するリポジトリの **Security** タブを開きます。
-2. **Report a vulnerability** をクリックします。
+Instead, report them privately through GitHub:
 
-この機能が使えないリポジトリの場合は、[お問い合わせフォーム](https://unitze.net/ja/contact) からご連絡ください。
+1. Go to the affected repository's **Security** tab.
+2. Click **Report a vulnerability**.
 
-迅速に対応するため、可能な範囲で次の情報を含めてください。
+If private reporting isn't available for that repository, contact us through our [contact form](https://unitze.net/contact).
 
-- 影響を受けるリポジトリとバージョン
-- 問題の種類と想定される影響
-- 再現手順、または概念実証（PoC）
-- 修正案（任意）
+To help us respond quickly, please include as much of the following as you can:
 
-## 報告後の流れ
+- The affected repository and version
+- The type of issue and its potential impact
+- Steps to reproduce, or a proof of concept
+- A suggested fix (optional)
 
-1. **3 営業日以内**に、受け付けた旨をご連絡します。
-2. 内容を調査して深刻度を判断し、進捗を随時お知らせします。
-3. 修正をリリースしたあと、必要に応じてセキュリティアドバイザリを公開します。ご希望があれば、報告者としてお名前を記載します。
+## What to expect
 
-責任ある開示にご協力いただき、ありがとうございます。
+1. We'll acknowledge your report within **3 business days**.
+2. We'll investigate and assess its severity, keeping you updated along the way.
+3. Once a fix is released, we'll publish a security advisory where appropriate and credit you if you'd like.
+
+Thank you for practicing responsible disclosure.

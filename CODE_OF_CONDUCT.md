@@ -1,40 +1,41 @@
-# 行動規範
+**English** · [日本語](CODE_OF_CONDUCT.ja.md)
 
-## 私たちの誓い
+# Code of Conduct
 
-Unitze のメンバー、コントリビューター、リーダーは、年齢、体格、目に見える・見えない障害、民族、性的特徴、性自認と性表現、経験の度合い、学歴、社会経済的地位、国籍、容姿、人種、宗教、性的指向に関わらず、誰もがハラスメントを受けることなくコミュニティに参加できるようにすることを誓います。
+## Our pledge
 
-私たちは、オープンで、温かく、多様で、包摂的で、健全なコミュニティにつながるように行動します。
+We, as members, contributors and leaders of Unitze, pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-## 私たちの基準
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive and healthy community.
 
-好ましい行動の例:
+## Our standards
 
-- 他者への共感と思いやりを示す
-- 自分と異なる意見、視点、経験を尊重する
-- 建設的なフィードバックを伝え、また快く受け入れる
-- 自分の過ちに責任を持ち、影響を受けた人に謝罪し、経験から学ぶ
-- 個人の利益だけでなく、コミュニティ全体にとって最善のことを考える
+Examples of behavior that contributes to a positive environment:
 
-容認されない行動の例:
+- Demonstrating empathy and kindness toward other people
+- Being respectful of differing opinions, viewpoints and experiences
+- Giving and gracefully accepting constructive feedback
+- Accepting responsibility, apologizing to those affected by our mistakes, and learning from the experience
+- Focusing on what is best not just for us as individuals, but for the community as a whole
 
-- 性的な言葉や画像の使用、あらゆる種類の性的な注目や誘い
-- 荒らし、侮辱的・軽蔑的なコメント、個人攻撃や政治的な攻撃
-- 公的・私的なハラスメント
-- 住所やメールアドレスなど、他者の個人情報を本人の明示的な許可なく公開すること
-- その他、職業上の場において不適切と合理的に判断される行為
+Examples of unacceptable behavior:
 
-## 適用範囲
+- The use of sexualized language or imagery, and sexual attention or advances of any kind
+- Trolling, insulting or derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing others' private information, such as a physical or email address, without their explicit permission
+- Other conduct which could reasonably be considered inappropriate in a professional setting
 
-この行動規範は、リポジトリ、Issue、プルリクエスト、Discussions、チャットなど、Unitze のすべてのコミュニティ空間に適用されます。また、公の場でコミュニティを公式に代表して行動する場合にも適用されます。
+## Scope
 
-## 報告と対応
+This Code of Conduct applies within all Unitze community spaces — repositories, issues, pull requests, discussions and chat — and also when an individual is officially representing the community in public spaces.
 
-容認されない行動を経験・目撃した場合は、[お問い合わせフォーム](https://unitze.net/ja/contact) から、または Unitze のメンバーに直接ご連絡ください。
-すべての報告は迅速かつ公正に確認・調査し、報告者のプライバシーと安全を尊重します。
+## Enforcement
 
-コミュニティのリーダーは、行動規範への違反に対して、非公開の注意、一時的な参加禁止、恒久的な参加禁止など、適切と判断する措置を取ることがあります。
+If you experience or witness unacceptable behavior, please report it through our [contact form](https://unitze.net/contact) or reach out to any Unitze member directly. All reports will be reviewed and investigated promptly and fairly, and we will respect the privacy and security of the reporter.
 
-## 出典
+Community leaders may take any action they deem appropriate in response to a violation, including a private warning, a temporary ban, or a permanent ban from the community.
 
-この行動規範は、[Contributor Covenant](https://www.contributor-covenant.org/ja/version/2/1/code_of_conduct/) バージョン 2.1 を基にしています。
+## Attribution
+
+This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), version 2.1.

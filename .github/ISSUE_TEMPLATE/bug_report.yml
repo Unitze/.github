@@ -1,53 +1,53 @@
-name: 🐛 バグ報告
-description: 期待どおりに動かない問題を報告する
+name: 🐛 Bug report
+description: Something isn't working as expected
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        バグを報告していただき、ありがとうございます。セキュリティ上の脆弱性は、公開の Issue ではなくセキュリティポリシーの手順で報告してください。
+        Thanks for taking the time to report a bug! For security vulnerabilities, please follow our security policy instead of opening a public issue.
   - type: textarea
     id: description
     attributes:
-      label: 概要
-      description: どのような問題が起きているか、簡潔に書いてください。
+      label: Description
+      description: A clear, concise description of the problem.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: 再現手順
+      label: Steps to reproduce
       placeholder: |
-        1. ○○を開く
-        2. ○○をクリックする
-        3. エラーが表示される
+        1. Open ...
+        2. Click ...
+        3. See error
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: 期待する動作
-      description: 本来はどうなるべきですか？
+      label: Expected behavior
+      description: What did you expect to happen?
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
-      label: 実際の動作
-      description: 実際にはどうなりましたか？エラーメッセージやスクリーンショットがあれば添付してください。
+      label: Actual behavior
+      description: What happened instead? Include error messages or screenshots if you have them.
     validations:
       required: true
   - type: textarea
     id: environment
     attributes:
-      label: 環境
+      label: Environment
       placeholder: |
         - OS:
-        - ブラウザ / ランタイム:
-        - バージョン:
+        - Browser / runtime:
+        - Version:
   - type: textarea
     id: additional
     attributes:
-      label: 補足情報
-      description: その他、問題の解決に役立ちそうな情報があれば書いてください。
+      label: Additional context
+      description: Anything else that might help.

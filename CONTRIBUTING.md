@@ -1,55 +1,56 @@
-# コントリビューションガイド
+**English** · [日本語](CONTRIBUTING.ja.md)
 
-Unitze のプロジェクトに関心を持っていただき、ありがとうございます。
-このガイドでは、Unitze のすべてのリポジトリに共通する基本的なルールをまとめています。リポジトリに独自の `CONTRIBUTING.md` がある場合は、そちらを優先してください。
+# Contributing to Unitze
 
-参加される方は、[行動規範](CODE_OF_CONDUCT.md) を守ってください。
+Thanks for your interest in contributing! This guide covers the basics that apply across all Unitze repositories. If a project has its own `CONTRIBUTING.md`, that one takes precedence.
 
-## Issue を作成する
+Everyone participating is expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-- **まず検索してください。** 同じ内容の Issue がすでにあるかもしれません。
-- **テンプレートを使ってください。** 問題をすばやく理解し、再現するのに役立ちます。
-- **セキュリティ上の問題は Issue にしないでください。** [SECURITY.md](SECURITY.md) の手順で非公開に報告してください。
+## Reporting issues
 
-## 変更を加える
+- **Search first.** Someone may have already reported the same thing.
+- **Use the templates.** They help us understand and reproduce the problem quickly.
+- **Report security issues privately.** Please don't open a public issue — see [SECURITY.md](SECURITY.md).
 
-1. リポジトリをフォークします（メンバーは直接ブランチを作成できます）。
-2. `main` から、内容がわかる名前でブランチを作成します。
+## Making changes
+
+1. Fork the repository (members can branch directly).
+2. Create a branch from `main` with a descriptive name:
    - `feat/tab-groups`
    - `fix/123-crash-on-startup`
    - `docs/update-readme`
-3. 変更を加えます。コミットは目的ごとに分けてください。
-4. プルリクエストを作成し、テンプレートに沿って記入します。
-5. レビューで承認され、CI が通ったらメンテナーがマージします。
+3. Make your changes, keeping each commit focused on one thing.
+4. Open a pull request and fill in the template.
+5. Once it's approved and CI passes, a maintainer will merge it.
 
-## コミットメッセージ
+## Commit messages
 
-[Conventional Commits](https://www.conventionalcommits.org/ja/v1.0.0/) に従います。
+We follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/):
 
 ```
-<type>: <変更の要約>
+<type>: <short summary>
 
-<本文（任意）: 何を、なぜ変更したか>
+<optional body explaining what changed and why>
 ```
 
-| type | 用途 |
+| Type | Use it for |
 | --- | --- |
-| `feat` | 新機能 |
-| `fix` | バグ修正 |
-| `docs` | ドキュメントのみの変更 |
-| `style` | フォーマットなど、動作に影響しない変更 |
-| `refactor` | バグ修正や機能追加を伴わないコードの改善 |
-| `perf` | パフォーマンスの改善 |
-| `test` | テストの追加・修正 |
-| `chore` | ビルド、ツール、依存関係などの更新 |
+| `feat` | A new feature |
+| `fix` | A bug fix |
+| `docs` | Documentation only |
+| `style` | Formatting and other changes that don't affect behavior |
+| `refactor` | Code changes that neither fix a bug nor add a feature |
+| `perf` | Performance improvements |
+| `test` | Adding or updating tests |
+| `chore` | Build, tooling and dependency updates |
 
-## プルリクエスト
+## Pull requests
 
-- 1 つのプルリクエストでは、1 つの目的だけを扱ってください。小さい PR ほど早くレビューできます。
-- 関連する Issue があればリンクしてください（例: `Closes #123`）。
-- 見た目が変わる場合は、スクリーンショットや動画を添付してください。
-- マージには、少なくとも 1 人の承認が必要です。
+- Keep each pull request to a single purpose. Smaller PRs get reviewed faster.
+- Link related issues (e.g. `Closes #123`).
+- Include screenshots or recordings for any visual change.
+- At least one approving review is required before merging.
 
-## わからないことがあったら
+## Questions
 
-[SUPPORT.md](SUPPORT.md) を参照してください。
+Not sure where to start? See [SUPPORT.md](SUPPORT.md).

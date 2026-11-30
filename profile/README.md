@@ -4,9 +4,11 @@
 
 ### We create. We ship.
 
-ものづくりで世界に貢献するクリエイターチーム
+A creator team of student engineers, contributing to the world through making things.
 
 [Website](https://unitze.net) · [Blog](https://unitze.net/blog) · [Works](https://unitze.net/works) · [Members](https://unitze.net/members) · [Contact](https://unitze.net/contact)
+
+**English** · [日本語](./README.ja.md)
 
 </div>
 
@@ -14,21 +16,21 @@
 
 ## About
 
-Unitze は、学生エンジニアを中心としたクリエイターチームです。
+Unitze is a creator team made up mostly of student engineers.
 
-それぞれが得意分野を持ち寄り、デザインから実装、リリースまでを自分たちの手で一貫して手がけています。
-アイデアを形にし、届けるところまでやり切る。それが私たちのスタイルです。
+Each of us brings our own strengths, and together we handle everything ourselves — from design to implementation to release.
+We turn ideas into real products and see them all the way through to the people who use them.
 
-プロダクトやメンバーの紹介は [unitze.net](https://unitze.net) をご覧ください。
+To learn more about our products and members, visit [unitze.net](https://unitze.net).
 
 ## Contact
 
-コラボレーションのご提案やご質問は、[お問い合わせフォーム](https://unitze.net/contact) からお気軽にどうぞ。
+Have an idea for a collaboration, or a question for us? Feel free to reach out through our [contact form](https://unitze.net/contact).
 
 ## Contributing
 
-Unitze のプロジェクトへのコントリビューションを歓迎しています。参加の前に、以下をご一読ください。
+We welcome contributions to Unitze projects. Before getting started, please take a look at:
 
-- [コントリビューションガイド](https://github.com/Unitze/.github/blob/main/CONTRIBUTING.md)
-- [行動規範](https://github.com/Unitze/.github/blob/main/CODE_OF_CONDUCT.md)
-- [セキュリティポリシー](https://github.com/Unitze/.github/blob/main/SECURITY.md)
+- [Contributing Guide](https://github.com/Unitze/.github/blob/main/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/Unitze/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Security Policy](https://github.com/Unitze/.github/blob/main/SECURITY.md)

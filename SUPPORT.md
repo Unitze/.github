@@ -1,18 +1,20 @@
-# サポート
+**English** · [日本語](SUPPORT.ja.md)
 
-## 質問・アイデア
+# Getting Help
 
-- まずはプロジェクトの README やドキュメント、既存の Issue を確認してください。答えが見つかるかもしれません。
-- 解決しない場合は、リポジトリの Discussions（有効な場合）で質問するか、Issue を作成してください。
+## Questions and ideas
 
-## バグ報告・機能要望
+- Check the project's README and documentation, and search existing issues — your answer may already be there.
+- If not, ask in the repository's Discussions (where enabled) or open an issue.
 
-該当するリポジトリで Issue を作成し、内容に合ったテンプレートを選んでください。
+## Bugs and feature requests
 
-## コラボレーション・その他のお問い合わせ
+Open an issue in the relevant repository and choose the matching template.
 
-コラボレーションのご提案やその他のお問い合わせは、[お問い合わせフォーム](https://unitze.net/contact) からどうぞ。
+## Collaboration and general inquiries
 
-## セキュリティ
+For collaboration proposals or anything else, reach us through our [contact form](https://unitze.net/contact).
 
-脆弱性の報告は、[セキュリティポリシー](SECURITY.md) の手順に従ってください。
+## Security
+
+To report a vulnerability, please follow our [Security Policy](SECURITY.md).
